@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">You Gram</string>
+    <string name="tab_chats">Чаты</string>
+    <string name="tab_calls">Звонки</string>
+    <string name="tab_music">Музыка</string>
+    <string name="tab_settings">Настройки</string>
+    <string name="tab_profile">Профиль</string>
+    <string name="search_hint">Поиск чатов и сообщений…</string>
+    <string name="compose_hint">Сообщение…</string>
+    <string name="ghost_active">Режим призрака активен</string>
+    <string name="saved_messages">Избранное</string>
+    <string name="archived_chats">Архив</string>
+    <string name="empty_search_title">Ничего не найдено</string>
+    <string name="empty_search_subtitle">Попробуйте другой запрос или переключите папку</string>
+    <string name="cd_open_drawer">Открыть меню</string>
+    <string name="cd_search">Поиск</string>
+    <string name="cd_back">Назад</string>
+    <string name="cd_send">Отправить</string>
+    <string name="cd_voice">Голосовое сообщение</string>
+    <string name="cd_attach">Вложение</string>
+    <string name="cd_emoji">Смайлы и форматирование</string>
+    <string name="cd_new_chat">Новый чат</string>
+    <string name="cd_ghost">Режим призрака</string>
+    <string name="cd_more">Ещё</string>
+    <string name="cd_call">Аудиозвонок</string>
+    <string name="cd_video_call">Видеозвонок</string>
+    <string name="cd_close">Закрыть</string>
+    <string name="cd_pin">Закрепить</string>
+    <string name="cd_mute">Без звука</string>
+    <string name="cd_clear_reply">Отменить ответ</string>
+    <string name="cd_theme_cycle">Сменить тему</string>
+    <string name="cd_quick_panel">Быстрая панель</string>
+    <string name="cd_mark_read">Прочитать всё</string>
+    <string name="cd_chat_avatar">Аватар чата</string>
+    <string name="cd_banner">Декоративный баннер You Gram</string>
+</resources>
